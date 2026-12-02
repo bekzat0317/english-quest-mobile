@@ -49,3 +49,35 @@ English Quest мобильді қосымшасының деректер
 ағындары модельденіп, деректер қоры жобаланды.
 Кестелер арасындағы байланыстар анықталып,
 SQL сұраныстары тәжірибе жүзінде тексерілді.
+
+
+
+## 14-апта. Интерфейс
+
+[Навигация диаграммасы](docs/ui/navigation.png) · [Draw.io](docs/ui/navigation.drawio)
+
+| Экран | Талап | Кесте және бағандар |
+|---|---|---|
+| [Кіру](docs/ui/screens/01-login.png) | Т1 | users.email |
+| [Басты бет](docs/ui/screens/02-home.png) | Т2 | users.name |
+| [Тақырыптар](docs/ui/screens/03-topics.png) | Т2, Т3 | topics.id, title |
+| [Сұрақ](docs/ui/screens/04-quiz.png) | Т3, Т4 | questions.question_text, answers.id, answer_text; attempts.user_id, answer_id |
+| [Нәтиже](docs/ui/screens/05-result.png) | Т5–Т7 | answers.is_correct, attempts.score, attempted_at |
+| [Прогресс](docs/ui/screens/06-progress.png) | Т8 | users.name, attempts.user_id, score (SUM) |
+| [Тіркелу](docs/ui/screens/07-register.png) | Т1 | users.name, email, role |
+
+ID мәндері жүйеде беріледі; attempted_at әдепкі CURRENT_TIMESTAMP; role әдепкі интерфейс таңдауы student. Пароль бағаны жоқ, сондықтан кіру тек прототип, нақты аутентификация емес.
+
+| Түс | Мағынасы |
+|---|---|
+| #F4F6FA | Фон |
+| #18243B | Мәтін |
+| #315ACB | Әрекет |
+| #16834B | is_correct=true, score=10 |
+| #B42318 | is_correct=false, score=0, валидация |
+
+Schema-да status бағаны жоқ; жауап күйі is_correct және score арқылы көрсетіледі.
+
+[Интерфейсті бағалау](docs/ui/evaluation.md)
+
+- [Дұрыс жауап нәтижесі](docs/ui/screens/05-result-correct.png)
