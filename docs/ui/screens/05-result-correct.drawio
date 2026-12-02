@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="UI" id="0">
+    <mxGraphModel dx="1414" dy="760" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="420" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#18243B;fontColor=#F4F6FA;strokeColor=#18243B;fontSize=17;" value="Нәтиже · Дұрыс жауап · Т5–Т7" vertex="1">
+          <mxGeometry height="65" width="380" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#16834B;fontColor=#F4F6FA;strokeColor=#18243B;fontSize=17;" value="Дұрыс жауап: is · +10" vertex="1">
+          <mxGeometry height="60" width="380" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#315ACB;fontColor=#F4F6FA;strokeColor=#18243B;fontSize=17;" value="Қайталау" vertex="1">
+          <mxGeometry height="60" width="380" x="20" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="7" parent="1" style="rounded=1;whiteSpace=wrap;html=0;fillColor=#F4F6FA;fontColor=#18243B;strokeColor=#18243B;fontSize=17;" value="Басты бет" vertex="1">
+          <mxGeometry height="60" width="380" x="20" y="410" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

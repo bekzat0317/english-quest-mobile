@@ -79,3 +79,5 @@ ID мәндері жүйеде беріледі; attempted_at әдепкі CURRE
 Schema-да status бағаны жоқ; жауап күйі is_correct және score арқылы көрсетіледі.
 
 [Интерфейсті бағалау](docs/ui/evaluation.md)
+
+- [Дұрыс жауап нәтижесі](docs/ui/screens/05-result-correct.png)
